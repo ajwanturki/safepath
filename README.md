@@ -63,3 +63,17 @@ Figures are available in the portfolio case study linked above.
 - **Use Cases: Guidance and User Preferences:** This first page of the two-page use-case diagram shows sensor, phone, and user actors with proposed language, visual and audio guidance, vibration alerts, personalization, and feedback functions.
 
 - **Use Cases: Offline Support and Emergency Response:** This second page continues the same diagram with proposed authority notifications, mobile-platform compatibility, offline data storage, emergency contacts, and evacuation guidance. These are design requirements, not evidence of deployment.
+
+<!-- PROJECT-GALLERY-START -->
+
+## Project Gallery
+
+### Safepath Uml Page 13
+
+![Safepath Uml Page 13](assets/safepath-uml-page-13.png)
+
+### Safepath Uml Page 14
+
+![Safepath Uml Page 14](assets/safepath-uml-page-14.png)
+
+<!-- PROJECT-GALLERY-END -->
