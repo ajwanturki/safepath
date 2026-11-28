@@ -77,3 +77,7 @@ Figures are available in the portfolio case study linked above.
 ![Safepath Uml Page 14](assets/safepath-uml-page-14.png)
 
 <!-- PROJECT-GALLERY-END -->
+
+
+<!-- PORTFOLIO-LINK -->
+[Read the full case study](https://ajwanturki.github.io/projects/safepath.html)
